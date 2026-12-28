@@ -1,0 +1,166 @@
+/* One pivot at the punched slot keeps the metal clasp attached through a flip. */
+.lanyard {
+  --width: clamp(244px, min(23vw, 38svh), 350px);
+  --pivot: calc(50% - var(--width) * .52);
+  --axis: 48%;
+  position: relative;
+  perspective: 1250px;
+  perspective-origin: var(--axis) 47%;
+  isolation: isolate;
+}
+.strap, .suspension, .clasp, .badge, .face, .portrait, .sticker, .slot, .hint { position: absolute }
+.strap {
+  width: calc(var(--width) * .154);
+  top: -12px;
+  height: calc(var(--pivot) - var(--width) * .241 + 12px);
+  left: calc(var(--axis) - var(--width) * .077);
+  background: linear-gradient(#6b1d0024, transparent 24%, transparent 84%, #74240560), url('/weave.svg') bottom center / 100% auto repeat-y;
+  transform-origin: center top;
+  box-shadow: 2px 1px 3px #513a1936, 7px 8px 14px #4821001a;
+  pointer-events: none;
+}
+.suspension {
+  width: var(--width);
+  aspect-ratio: 1 / 1.37;
+  top: calc(var(--pivot) - var(--width) * .073);
+  left: calc(var(--axis) - var(--width) / 2);
+  transform-origin: center 5.33%;
+  transform-style: preserve-3d;
+  transform: rotateZ(8deg);
+  z-index: 1;
+}
+.mount {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform-origin: center 5.33%;
+  transform: rotateY(-6deg) rotateX(3deg);
+}
+.badge[aria-pressed="true"] { transform: rotateY(180deg) }
+@media (prefers-reduced-motion: no-preference) {
+  .badge.turning { transition: transform 270ms var(--ease-in-out) }
+  .badge:active .face { box-shadow: inset 0 1px 2px white, 0 2px 0 #bdb9b0, 7px 15px 12px -10px #33240926, 15px 32px 50px -10px #3524073d }
+}
+@media (prefers-reduced-motion: reduce) {
+  .badge:active .face { background-color: #f5f3ea }
+}
+.clasp {
+  width: 19%;
+  height: auto;
+  left: 40.5%;
+  top: -13.95%;
+  transform-origin: center 92%;
+  transform: translateZ(6px) rotate(-8deg);
+  filter: drop-shadow(1px 2px 1.4px #271e1660);
+  pointer-events: none;
+}
+.badge {
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  container-type: inline-size;
+  transform-style: preserve-3d;
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+  -webkit-touch-callout: none;
+  font-size: 1rem;
+  text-align: left;
+  border-radius: 5.4% / 4%;
+  outline-offset: 7px;
+}
+.badge:active { cursor: grabbing }
+.badge img, .badge span { pointer-events: none; -webkit-user-drag: none }
+.face {
+  display: block;
+  inset: 0;
+  background: #fffef9;
+  border: 1px solid #e4e1d7;
+  border-radius: inherit;
+  backface-visibility: hidden;
+  transform: translateZ(1.5px);
+  box-shadow:
+    inset 0 1px 2px 1px white,
+    inset 0 -1px 2px #b3ac9738,
+    0 1px 0 #cccac2, 0 2px 0 #dfdcd3, 0 3px 0 #aaa9a0,
+    1px 5px 4px #29160012, 6px 13px 16px -8px #33240928,
+    12px 26px 44px -12px #3524073d;
+}
+.face::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: url('/grain.svg');
+  opacity: .15;
+  mix-blend-mode: multiply;
+}
+.slot {
+  width: 21%;
+  height: 2.15%;
+  top: 4.25%;
+  left: 39.5%;
+  border-radius: 24px;
+  background: #ccc9bd;
+  box-shadow: inset 0 2px 2px 1px #34281191, 0 1px 0 1px white, 0 -1px 0 1px #c6c2b7;
+}
+.portrait {
+  display: block;
+  inset: 10.75% 6% 32.5%;
+  background: #e0ded8;
+  border-radius: 2.3%;
+  overflow: hidden;
+}
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; filter: grayscale(1) contrast(1.06); mix-blend-mode: multiply }
+.sticker {
+  width: 26%;
+  height: auto;
+  top: 51.4%;
+  right: 1.9%;
+  transform: translateZ(1px) rotate(14deg);
+  filter: drop-shadow(1px 2px 1px #24190338);
+}
+.badge-name, .badge-role, .badge-bottom { position: absolute; left: 6%; line-height: 1.1 }
+.badge-name { top: 71.45%; font-size: 7.55cqw; font-weight: 735; letter-spacing: -.035em }
+.badge-role { top: 79.3%; font-size: 5.05cqw; letter-spacing: -.018em; font-weight: 490; color: #4b4b46 }
+.badge-bottom { display: flex; justify-content: space-between; align-items: center; right: 6%; bottom: 5%; font: bold 3.8cqw/1 monospace; letter-spacing: .07em }
+.badge-bottom img { width: 48%; height: 8.6cqw }
+.back { transform: rotateY(180deg) translateZ(1.5px); text-align: center }
+.back .badge-name, .back .badge-role, .turn { right: 6% }
+.back .badge-name { top: 14% }
+.qr { position: absolute; left: 14%; width: 72%; height: auto; top: 24%; mix-blend-mode: multiply }
+.turn { position: absolute; left: 6%; bottom: 5%; font-size: 4.6cqw; color: var(--accent-ink) }
+.hint {
+  bottom: max(39px, 50% - var(--width) * .985);
+  right: calc(52% + var(--width) * .80);
+  font-size: clamp(1.375rem, 1.95vw, 2rem);
+  transform: rotate(-9deg);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.hint svg { position: absolute; width: 3em; height: 2em; top: -.73em; left: 105% }
+
+@media (800px < width <= 1100px) {
+  .lanyard { --width: clamp(220px, 24vw, 264px); --axis: 52% }
+}
+@media (width <= 800px) {
+  .lanyard {
+    order: -1;
+    width: 100%;
+    --width: min(49vw, 220px);
+    --axis: 59%;
+    --pivot: calc(var(--width) * .241 + 52px);
+    height: calc(var(--width) * 1.37 + clamp(106px, 23vw, 122px));
+  }
+  .hint {
+    bottom: 17%;
+    right: calc(41% + var(--width) * .76);
+    width: 3.2em;
+    white-space: normal;
+    text-align: center;
+    font-size: clamp(19px, 4.8vw, 25px);
+  }
+  .hint svg { width: 2.4em; height: 1.6em; top: -1.8em; left: 55%; transform: rotate(-22deg) }
+}

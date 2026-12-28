@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540">
+  <defs>
+    <filter id="shade" x="-50%" y="-40%" width="210%" height="210%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="11" dy="24" stdDeviation="16" flood-color="#271506" flood-opacity=".22"/>
+      <feDropShadow dx="3" dy="6" stdDeviation="3" flood-color="#221101" flood-opacity=".26"/>
+    </filter>
+    <filter id="lift" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="3" dy="5" stdDeviation="3" flood-color="#211606" flood-opacity=".3"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/>
+    </filter>
+    <linearGradient id="steel" x2=".05" y2="1">
+      <stop stop-color="#26231e"/><stop offset=".12" stop-color="#fffef1"/><stop offset=".24" stop-color="#666561"/>
+      <stop offset=".4" stop-color="#eeeae4"/><stop offset=".52" stop-color="#fff"/><stop offset=".63" stop-color="#777772"/>
+      <stop offset=".86" stop-color="#1d1c17"/><stop offset="1" stop-color="#dbdad5"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#f7f4e9"/><stop offset=".45" stop-color="#fffef7"/><stop offset="1" stop-color="#e5e2d6"/></linearGradient>
+    <linearGradient id="desk" x2=".9" y2="1"><stop stop-color="#ff794d"/><stop offset="1" stop-color="#ed451a"/></linearGradient>
+    <linearGradient id="grip" x2="1" y2="0"><stop stop-color="#161412"/><stop offset=".17" stop-color="#45433e"/><stop offset=".3" stop-color="#5e5e59"/><stop offset=".56" stop-color="#1e1c19"/><stop offset=".9" stop-color="#0c0a09"/><stop offset="1" stop-color="#38342f"/></linearGradient>
+    <linearGradient id="glass" x2=".6" y2=".95"><stop stop-color="#e1f5ff" stop-opacity=".32"/><stop offset=".56" stop-color="#ccd7d3" stop-opacity=".05"/><stop offset=".57" stop-color="white" stop-opacity=".27"/><stop offset="1" stop-color="white" stop-opacity=".08"/></linearGradient>
+    <g id="sheet">
+      <rect width="386" height="490" rx="2" fill="url(#paper)"/>
+      <g font-family="Arial, sans-serif" fill="#1f1e1a">
+        <text x="36" y="52" font-size="12" letter-spacing="2" font-weight="bold">RESEARCH REPORT</text>
+        <text x="349" y="52" font-size="13" text-anchor="end">01 / 04</text>
+        <path d="M36 66h314M36 185h314M36 378h314" stroke="#21211d" stroke-width="1.3"/>
+        <text x="32" y="137" font-family="Georgia,serif" font-size="74" letter-spacing="-4.8" textLength="322" lengthAdjust="spacingAndGlyphs">DeepTrace</text>
+        <text x="36" y="165" font-size="16" letter-spacing=".6">Multi-agent research system</text>
+        <text x="35" y="411" font-size="13" font-weight="bold" letter-spacing="1">SOURCES</text>
+        <text x="204" y="411" font-size="13" font-weight="bold" letter-spacing="1">FINDINGS</text>
+        <path d="M35 427h140M35 437h143M35 447h117M204 427h146M204 437h142M204 447h105" fill="none" stroke="#817f73" stroke-width="3"/>
+      </g>
+      <g transform="translate(36 206)" fill="none" stroke="#20211e" stroke-width="1.52">
+        <path d="M0 48C51 54 45 34 88 25S152 124 196 47 240 -11 314 17"/>
+        <path d="M0 51C51 57 45 38 88 28S152 124 196 47 240 -6 314 21"/>
+        <path d="M0 54C51 60 45 41 88 31S152 124 196 48 240 -1 314 24"/>
+        <path d="M0 57C51 63 45 45 88 34S152 124 196 48 240 4 314 28"/>
+        <path d="M0 60C51 66 45 48 88 37S152 124 196 49 240 8 314 31"/>
+        <path d="M0 63C51 69 45 52 88 40S152 124 196 49 240 13 314 35"/>
+        <path d="M0 67C51 72 45 55 88 43S152 124 196 50 240 18 314 38"/>
+        <path d="M0 70C51 75 45 59 88 46S152 124 196 50 240 23 314 42"/>
+        <path d="M0 73C51 78 45 62 88 49S152 124 196 50 240 28 314 45"/>
+        <path d="M0 76C51 81 45 66 88 52S152 124 196 51 240 33 314 49"/>
+        <path d="M0 79C51 84 45 69 88 55S152 124 196 51 240 38 314 52"/>
+        <path d="M0 82C51 87 45 73 88 58S152 124 196 52 240 43 314 56"/>
+        <path d="M0 85C51 90 45 77 88 61S152 124 196 52 240 47 314 59"/>
+        <path d="M0 88C51 93 45 80 88 64S152 124 196 52 240 52 314 63"/>
+        <path d="M0 91C51 96 45 84 88 67S152 124 196 53 240 57 314 66"/>
+        <path d="M0 94C51 99 45 87 88 70S152 124 196 53 240 62 314 70"/>
+        <path d="M0 98C51 101 45 91 88 74S152 123 196 54 240 67 314 73"/>
+        <path d="M0 101C51 104 45 94 88 77S152 123 196 54 240 72 314 77"/>
+        <path d="M0 104C51 107 45 98 88 80S152 123 196 55 240 77 314 80"/>
+        <path d="M0 107C51 110 45 101 88 83S152 123 196 55 240 82 314 84"/>
+        <path d="M0 110C51 113 45 105 88 86S152 123 196 55 240 86 314 87"/>
+        <path d="M0 113C51 116 45 109 88 89S152 123 196 56 240 91 314 91"/>
+        <path d="M0 116C51 119 45 112 88 92S152 123 196 56 240 96 314 94"/>
+        <path d="M0 119C51 122 45 116 88 95S152 123 196 57 240 101 314 98"/>
+        <path d="M0 122C51 125 45 119 88 98S152 123 196 57 240 106 314 101"/>
+        <path d="M0 125C51 128 45 123 88 101S152 123 196 57 240 111 314 105"/>
+        <path d="M0 129C51 131 45 126 88 104S152 123 196 58 240 116 314 108"/>
+        <path d="M0 132C51 134 45 130 88 107S152 123 196 58 240 121 314 112"/>
+        <path d="M0 135C51 137 45 133 88 110S152 123 196 59 240 125 314 115"/>
+        <path d="M0 138C51 140 45 137 88 113S152 123 196 59 240 130 314 119"/>
+        <path d="M0 141C51 143 45 140 88 116S152 123 196 60 240 135 314 122"/>
+        <path d="M0 144C51 146 45 144 88 119S152 123 196 60 240 140 314 126"/>
+      </g>
+    </g>
+    <clipPath id="lens"><circle cx="535" cy="303" r="94"/></clipPath>
+  </defs>
+  <path fill="url(#desk)" d="M0 0h800v540H0z"/>
+  <g transform="rotate(-8 385 310)">
+    <g filter="url(#shade)">
+      <rect x="164" y="83" rx="3" width="392" height="500" transform="rotate(-5 164 83)" fill="#d5ceba"/>
+      <rect x="182" y="67" width="386" height="500" transform="rotate(-2 182 67)" fill="#fffdf1"/>
+      <path d="M192 65h387v490H192z" fill="#aea996"/>
+      <use href="#sheet" x="192" y="62"/>
+    </g>
+    <g transform="translate(234 64)" fill="none" stroke-linecap="round" filter="url(#lift)">
+      <path id="wire" d="M-4 24V-1C-4-23 25-23 25-1V60C25 76 2 76 2 60V-1C2-14 19-14 19-1V48" stroke="#4f504b" stroke-width="6"/>
+      <use href="#wire" stroke-width="3" style="color:white" transform="translate(-1 -1)" opacity=".6"/>
+      <path d="M-4-1C-4-23 25-23 25-1V60C25 76 2 76 2 60V-1C2-14 19-14 19-1V48" stroke="#fff" stroke-width="2.5" transform="translate(-1 -1)"/>
+      <path fill="#faf7ee" d="M-12 0H-1v40H-12z"/>
+    </g>
+  </g>
+  <g clip-path="url(#lens)">
+    <g transform="translate(535 303) scale(1.38) translate(-535 -303) rotate(-8 385 310)">
+      <use href="#sheet" x="192" y="62"/>
+    </g>
+  </g>
+  <g transform="translate(535 303) rotate(-42)" filter="url(#shade)">
+    <rect width="23" height="70" x="-11.5" y="94" rx="3" fill="url(#steel)"/>
+    <rect x="-21" y="139" width="42" height="163" rx="15" fill="url(#grip)"/>
+    <rect x="-21" y="130" width="42" height="19" rx="4" fill="url(#steel)"/>
+    <circle r="104" fill="none" stroke="#181713" stroke-width="16"/>
+    <circle r="109" fill="none" stroke="url(#steel)" stroke-width="4"/>
+    <circle r="96" fill="url(#glass)" stroke="url(#steel)" stroke-width="5"/>
+    <path d="M-48-71Q-19-93 16-84" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="6" opacity=".76"/>
+  </g>
+  <path filter="url(#grain)" opacity=".19" style="mix-blend-mode:multiply" d="M0 0h800v540H0z"/>
+</svg>

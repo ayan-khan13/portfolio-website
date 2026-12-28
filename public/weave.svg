@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="440" viewBox="0 0 96 440">
+  <defs>
+    <pattern id="fiber" width="6" height="5" patternUnits="userSpaceOnUse">
+      <path stroke="#741900" stroke-opacity=".34" stroke-width=".8" d="M0 0h6M0 2.5h6"/>
+      <path stroke="#ffba89" stroke-opacity=".55" stroke-width=".8" d="M1.5 0v2M4.5 2.5v2"/>
+    </pattern>
+    <linearGradient id="edge">
+      <stop stop-color="#9b2e07"/><stop offset=".03" stop-color="#ff7131"/><stop offset=".08" stop-color="#e03d09"/>
+      <stop offset=".12" stop-color="#f9551d"/><stop offset=".24" stop-color="#ff591a"/>
+      <stop offset=".87" stop-color="#f53805"/><stop offset=".91" stop-color="#d72b02"/>
+      <stop offset=".96" stop-color="#ff6936"/><stop offset="1" stop-color="#a32b08"/>
+    </linearGradient>
+  </defs>
+  <rect width="96" height="440" fill="url(#edge)"/>
+  <path d="M6 0v440M90 0v440" stroke="#802406" stroke-width="2" stroke-dasharray="6 2" opacity=".4"/>
+  <g fill="#211f1c" transform="translate(48 28)">
+    <g transform="translate(0 0)">
+      <path transform="translate(-23 -24) scale(.96)" d="M20 1h8v13.4l9.5-9.5 5.6 5.6-9.5 9.5H47v8H33.6l9.5 9.5-5.6 5.6-9.5-9.5V47h-8V33.6l-9.5 9.5-5.6-5.6 9.5-9.5H1v-8h13.4l-9.5-9.5 5.6-5.6 9.5 9.5Z"/>
+      <text transform="translate(-11 45) rotate(90)" textLength="135" lengthAdjust="spacingAndGlyphs" font-family="Arial, sans-serif" font-weight="900" font-size="33">AYAN KHAN</text>
+    </g>
+    <g transform="translate(0 220)">
+      <path transform="translate(-23 -24) scale(.96)" d="M20 1h8v13.4l9.5-9.5 5.6 5.6-9.5 9.5H47v8H33.6l9.5 9.5-5.6 5.6-9.5-9.5V47h-8V33.6l-9.5 9.5-5.6-5.6 9.5-9.5H1v-8h13.4l-9.5-9.5 5.6-5.6 9.5 9.5Z"/>
+      <text transform="translate(-11 45) rotate(90)" textLength="135" lengthAdjust="spacingAndGlyphs" font-family="Arial, sans-serif" font-weight="900" font-size="33">AYAN KHAN</text>
+    </g>
+  </g>
+  <rect width="96" height="440" fill="url(#fiber)"/>
+</svg>

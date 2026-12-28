@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="150" viewBox="0 0 100 150" fill="none">
+  <defs>
+    <linearGradient id="chrome">
+      <stop stop-color="#302f2c"/><stop offset=".05" stop-color="#96968e"/><stop offset=".11" stop-color="#fff"/>
+      <stop offset=".15" stop-color="#cfcec7"/><stop offset=".29" stop-color="#86867c"/><stop offset=".43" stop-color="#41423f"/>
+      <stop offset=".52" stop-color="#232422"/><stop offset=".61" stop-color="#5b5b56"/><stop offset=".76" stop-color="#ffffff"/>
+      <stop offset=".88" stop-color="#d0d1c9"/><stop offset=".94" stop-color="#6e6d66"/><stop offset="1" stop-color="#312e2c"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#8e8d83"/><stop offset=".07" stop-color="#fff"/><stop offset=".33" stop-color="#d4d3c7"/>
+      <stop offset=".49" stop-color="#302e2b"/><stop offset=".58" stop-color="#868681"/>
+      <stop offset=".75" stop-color="#fff"/><stop offset="1" stop-color="#45433d"/>
+    </linearGradient>
+    <linearGradient id="tint" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".6"/><stop offset=".2" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset=".66" stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-opacity=".67"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#chrome)" d="M5 6h90v18a10 10 0 0 1-10 10H15A10 10 0 0 1 5 24Z" stroke="#49483e" stroke-width="1.4"/>
+  <rect x="4" y="3" width="92" height="8" rx="3" fill="url(#rim)" stroke="#666"/>
+  <path d="M8 11h84v17H8z" fill="url(#tint)"/>
+  <path d="M11 28h78" stroke="#fff" stroke-opacity=".9"/>
+  <path d="M38 33h24v23H38z" fill="url(#chrome)" stroke="#191a16"/>
+  <rect x="33" y="42" width="34" height="9" rx="4" fill="url(#chrome)" stroke="#4c4a46"/>
+  <path d="M62 69c17 1 27 7 28 21l-6 3c-5-10-10-8-18-8Z" fill="url(#rim)" stroke="#5b5754"/>
+  <path d="M50 56c17 0 21 14 21 32v30c0 13-7 21-21 21s-21-8-21-21V86c0-16 5-30 21-30Z" fill="url(#chrome)" stroke="#363832" stroke-width="2"/>
+  <path d="M50 61c12 0 16 10 16 25v32c0 10-4 16-16 16s-16-6-16-16V86c0-15 4-25 16-25Z" fill="url(#tint)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M35 84v32M64 87v31" stroke="white" stroke-opacity=".85" stroke-width="1.5"/>
+  <rect x="39" y="66" width="22" height="23" rx="11" fill="url(#rim)" stroke="#302f29" stroke-width="2"/>
+  <circle cx="50" cy="77" r="6" fill="url(#chrome)" stroke="white"/>
+  <path d="M35 106h30v11c0 10-5 15-15 15s-15-5-15-15Z" fill="url(#chrome)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M39 111h22" stroke="#fff" stroke-opacity=".55"/>
+</svg>

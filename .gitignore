@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.work/
+.vercel/
+.env*
+*.local
+*.log
+.DS_Store
+ayan-khan-portfolio.zip

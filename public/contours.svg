@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 760" fill="none" stroke="#5288b1" stroke-opacity=".24" stroke-width="1.25">
+  <defs><path id="wave" d="M-90 68 C180 468 340 -97 660 172 S430 402 325 470 S254 693 -36 647"/></defs>
+  <use href="#wave" transform="translate(0 0) scale(1.000)"/>
+  <use href="#wave" transform="translate(11.4 13.44) scale(0.959)"/>
+  <use href="#wave" transform="translate(22.8 26.88) scale(0.918)"/>
+  <use href="#wave" transform="translate(34.2 40.32) scale(0.877)"/>
+  <use href="#wave" transform="translate(45.6 53.76) scale(0.836)"/>
+  <use href="#wave" transform="translate(57 67.2) scale(0.795)"/>
+  <use href="#wave" transform="translate(68.4 80.64) scale(0.754)"/>
+  <use href="#wave" transform="translate(79.8 94.08) scale(0.713)"/>
+  <use href="#wave" transform="translate(91.2 107.52) scale(0.672)"/>
+  <use href="#wave" transform="translate(102.6 120.96) scale(0.631)"/>
+  <use href="#wave" transform="translate(114 134.4) scale(0.590)"/>
+  <use href="#wave" transform="translate(125.4 147.84) scale(0.549)"/>
+  <use href="#wave" transform="translate(136.8 161.28) scale(0.508)"/>
+  <use href="#wave" transform="translate(148.2 174.72) scale(0.467)"/>
+  <use href="#wave" transform="translate(159.6 188.16) scale(0.426)"/>
+  <use href="#wave" transform="translate(171 201.6) scale(0.385)"/>
+</svg>

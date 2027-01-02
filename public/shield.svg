@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540">
+  <defs>
+    <filter id="shade" x="-50%" y="-40%" width="210%" height="210%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="11" dy="24" stdDeviation="16" flood-color="#271506" flood-opacity=".22"/>
+      <feDropShadow dx="3" dy="6" stdDeviation="3" flood-color="#221101" flood-opacity=".26"/>
+    </filter>
+    <filter id="lift" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="3" dy="5" stdDeviation="3" flood-color="#211606" flood-opacity=".3"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/>
+    </filter>
+    <linearGradient id="desk" x2=".75" y2="1"><stop stop-color="#aac5db"/><stop offset="1" stop-color="#6586ab"/></linearGradient>
+    <linearGradient id="folder" x2=".22" y2="1"><stop stop-color="#ffda83"/><stop offset="1" stop-color="#e5a339"/></linearGradient>
+  </defs>
+  <path fill="url(#desk)" d="M0 0h800v540H0z"/>
+  <g transform="rotate(-7 400 270)" filter="url(#shade)">
+    <path fill="#d69a37" stroke="#f9d488" stroke-width="3" d="M136 428V140q0-13 13-13h144l36 35h315q12 0 12 12v254Z"/>
+    <rect x="172" y="95" width="448" height="340" fill="#e9e3d6" transform="rotate(-4 396 265)"/>
+    <g transform="rotate(10 400 275)" filter="url(#lift)">
+      <rect x="176" y="55" width="442" height="350" fill="#fffdf4"/>
+      <g font-family="Arial,sans-serif" fill="#20252a">
+        <text x="210" y="97" font-size="14" font-weight="bold" letter-spacing="3">PERSONAL RECORD</text>
+        <text x="581" y="97" font-size="14" text-anchor="end">01 / 35</text>
+        <path stroke="#333" d="M210 112h371"/>
+        <path fill="#bfc4c3" d="M210 133h85v91h-85z"/>
+        <circle cx="252" cy="163" r="19" fill="#64717b"/>
+        <path fill="#64717b" d="M219 224v-11q0-25 33-25t33 25v11z"/>
+        <path d="M212 155h81v13h-81zM319 134h188v17H319zM319 170h255v17H319zM319 206h147v17H319z"/>
+        <path stroke="#777" stroke-width="4" d="M211 247h353m-353 15h280"/>
+      </g>
+    </g>
+    <g filter="url(#lift)">
+      <rect x="127" y="259" width="538" height="211" rx="13" fill="url(#folder)" stroke="#ffe5a6" stroke-width="2"/>
+      <path d="M137 448h518m-518 7h518" stroke="#aa6b16" opacity=".5"/>
+      <rect x="167" y="304" width="457" height="103" rx="4" fill="#fff9e6"/>
+      <g fill="#162d46">
+        <path d="M227 318l33 12v21q0 27-33 43-33-16-33-43v-21Z"/>
+        <path d="M211 354l12 12 21-25" fill="none" stroke="#fffae8" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+        <text x="280" y="374" font-family="Arial,sans-serif" font-weight="bold" font-size="55" letter-spacing="-2" textLength="320" lengthAdjust="spacingAndGlyphs">DPDP Shield</text>
+      </g>
+    </g>
+    <g transform="translate(545 198) rotate(16)" filter="url(#lift)">
+      <rect width="151" height="44" rx="3" fill="#fef5df" stroke="#c84020" stroke-width="3"/>
+      <text x="76" y="29" text-anchor="middle" fill="#bf351c" font-size="20" font-family="monospace" font-weight="bold" letter-spacing="2">REDACTED</text>
+    </g>
+  </g>
+  <path filter="url(#grain)" opacity=".2" style="mix-blend-mode:multiply" d="M0 0h800v540H0z"/>
+</svg>

@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#f8f7f2">
   <meta name="color-scheme" content="light">
   <title>Mohammad Ayan Khan — AI &amp; Machine Learning Engineer</title>
-  <meta name="description" content="Meet Mohammad Ayan Khan, a computer science student in Bhubaneswar, India. Explore his multi-agent research system DeepTrace AI and PDF assistant CourseMate AI.">
+  <meta name="description" content="Explore Mohammad Ayan Khan’s AI projects in research, document search and privacy, including DeepTrace AI, CourseMate AI and DPDP Shield.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mohammad Ayan Khan — AI &amp; Machine Learning Engineer">
-  <meta property="og:description" content="Research agents, document search and machine learning projects by Mohammad Ayan Khan.">
+  <meta property="og:description" content="Research agents, document search and AI privacy tools by Mohammad Ayan Khan.">
   <link rel="icon" type="image/svg+xml" href="/mark.svg">
   <link rel="stylesheet" href="/src/style.css">
   <link rel="stylesheet" href="/src/badge.css">
@@ -64,7 +64,7 @@
             <path d="M3 19C99 2 239-5 338 8Q347 10 340 13C245 4 101 13 7 24Q1 24 3 19Z"/>
             <path d="M65 22C168 10 269 8 344 15Q351 16 345 18C265 13 163 17 68 25Z"/>
           </svg></em></h1>
-          <p>I build AI agents and document search tools that show you where their answers come from.</p>
+          <p>Aspiring to engineer intelligent systems that make a lasting impact on how we live and work.</p>
           <div class="actions">
             <a class="button" href="#projects">View projects <svg width="20" height="20" class="icon" aria-hidden="true"><use href="#down"/></svg></a>
             <div class="socials"><a href="https://github.com/ayan-khan13" aria-label="GitHub" target="_blank" rel="noopener me"><svg width="20" height="20" class="icon" aria-hidden="true"><use href="#github"/></svg></a>
@@ -119,6 +119,31 @@
         <a class="link" href="https://github.com/ayan-khan13" target="_blank" rel="noopener me">All on GitHub <svg width="20" height="20" class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
       </div>
       <div class="work">
+        <article class="project" id="dpdp-shield">
+          <div class="cover">
+            <img src="/shield.svg" width="800" height="540" alt="" fetchpriority="low">
+          </div>
+          <div class="project-text">
+            <p class="index">AI privacy gateway</p>
+            <h3>DPDP Shield</h3>
+            <p>DPDP Shield masks personal data and blocks credentials before messages reach an AI model. It detects 35 categories of sensitive data across English, Hindi and Hinglish, with four industry profiles.</p>
+            <p class="stack">Python · FastAPI · OpenAI API · Regex · SQLAlchemy · SQLite · ChromaDB · Streamlit · Docker · Pytest · Render</p>
+            <div class="project-links">
+              <a href="https://dpdp-sheild-1.streamlit.app/" aria-label="Live demo of DPDP Shield" target="_blank" rel="noopener">Live demo <svg width="20" height="20" class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+              <a href="https://github.com/ayan-khan13/DPDP-SHEILD" aria-label="GitHub repository for DPDP Shield" target="_blank" rel="noopener">GitHub <svg width="20" height="20" class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+            </div>
+            <details>
+              <summary>How it performed <svg width="20" height="20" class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+              <ul>
+                <li>I evaluated 800 synthetic records. On an independent set of 100 messages, the gateway achieved 98.55% precision, a 94.44% F1 score and 99% policy accuracy.</li>
+                <li>In an independent mock evaluation, two stages of inspection reduced residual disclosures by 83.33% and blocked 98.41% of credentials.</li>
+                <li>I built 13 REST API operations with privacy-preserving audit logs and automated retention, and verified erasure in both SQLite and ChromaDB.</li>
+                <li>I packaged the application with Docker Compose and deployed it on Render and Streamlit Cloud. All 111 automated tests passed, covering 95% of application statements.</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
         <article class="project">
           <div class="cover cover-trace">
             <img src="/trace.svg" width="800" height="540" alt="" fetchpriority="low">
@@ -193,11 +218,13 @@
       <h2 id="skills-title">My <em>skills</em></h2>
       <dl>
           <div><dt>Programming</dt><dd>Python, SQL</dd></div>
-          <div><dt>Data &amp; machine learning</dt><dd>Pandas, NumPy, scikit-learn, Exploratory data analysis, Feature engineering, Model evaluation</dd></div>
-          <div><dt>Generative AI</dt><dd>LLMs, RAG, Multi-agent systems, Prompt engineering, Semantic search, Vector embeddings</dd></div>
+          <div><dt>Data analysis</dt><dd>Pandas, NumPy, exploratory data analysis (EDA)</dd></div>
+          <div><dt>Machine learning</dt><dd>scikit-learn, feature engineering, model evaluation</dd></div>
+          <div><dt>Generative AI</dt><dd>Large language models (LLMs), retrieval-augmented generation (RAG), AI agents, multi-agent systems, prompt engineering, semantic search, vector embeddings</dd></div>
           <div><dt>AI frameworks &amp; APIs</dt><dd>LangChain, LangGraph, Hugging Face, OpenAI, Groq, Tavily</dd></div>
-          <div><dt>Backend &amp; databases</dt><dd>FastAPI, REST APIs, Pydantic, MySQL, ChromaDB</dd></div>
-          <div><dt>Tools &amp; deployment</dt><dd>Git, GitHub, VS Code, Jupyter, Streamlit, Vercel</dd></div>
+          <div><dt>Backend &amp; databases</dt><dd>FastAPI, REST APIs, Pydantic, MySQL, SQLite, SQLAlchemy, ChromaDB</dd></div>
+          <div><dt>Privacy &amp; testing</dt><dd>Regex, PII detection, data masking, Pytest</dd></div>
+          <div><dt>Tools &amp; deployment</dt><dd>Git, GitHub, VS Code, Jupyter, Streamlit, Vercel, Render, Docker</dd></div>
       </dl>
     </section>
     <section id="contact" aria-labelledby="contact-title">

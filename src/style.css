@@ -106,7 +106,39 @@ nav [aria-current] { color: var(--accent-ink) }
 .resume .icon { width: 17px; stroke-width: 2 }
 .menu, #mobile-nav { display: none }
 
-.hero-wrap { overflow: clip }
+.hero-wrap {
+  overflow: clip;
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(108deg, #fff5e5, var(--paper) 40%, #dbeaf4 90%);
+}
+/* Clip full-bleed section backgrounds without changing the content width. */
+main {
+  --grid: linear-gradient(#426b9217 1px, transparent 1px) center top / 32px 32px,
+          linear-gradient(90deg, #426b9217 1px, transparent 1px) center top / 32px 32px;
+  overflow-x: clip;
+}
+.hero-wrap::before, .hero-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.hero-wrap::before {
+  background: var(--grid);
+  mask-image: linear-gradient(105deg, #0005, #0001 28%, #000 78%);
+}
+.hero-wrap::after {
+  background: url('/plot.svg') center / 100% 100% no-repeat;
+  width: min(51vw, 780px);
+  left: calc(50% - min(1vw, 15px));
+}
+@media (width <= 800px) {
+  .hero-wrap { background: linear-gradient(162deg, #daeaf6 8%, var(--paper) 60%, #fff5e5) }
+  .hero-wrap::before { mask-image: linear-gradient(#000 22%, #0001 75%) }
+  .hero-wrap::after { inset: 0; width: min(100%, 610px); margin-inline: auto; height: min(65vw, 260px) }
+}
 .hero {
   display: grid;
   grid-template-columns: 61% 39%;
@@ -169,8 +201,62 @@ h1 em svg { position: absolute; width: 101%; height: .26em; top: 93%; left: 1%; 
 .clock { font-variant-numeric: tabular-nums; display: inline-block }
 .clock::before { content: '·'; margin-right: 9px }
 
-.region { padding-block: var(--rhythm); border-top: 1px solid var(--rule) }
-#projects { padding-top: clamp(42px, 4.15vw, 62px) }
+.region {
+  padding-block: var(--rhythm);
+  position: relative;
+  isolation: isolate;
+}
+.region::before, .region::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+}
+.region::before {
+  inset: 0 calc(50% - 50vw);
+  border-top: 1px solid var(--rule);
+}
+#projects {
+  --rule: #bcced6;
+  padding-top: clamp(42px, 4.15vw, 62px);
+}
+#projects::before {
+  background:
+    url('/contours.svg') left -9vw top -55px / min(62vw, 970px) auto repeat-y,
+    radial-gradient(#416e941c .95px, transparent 1.1px) center top / 19px 19px,
+    linear-gradient(112deg, #d6e8f6, #f1f6fa 58%, #e0edf5);
+}
+#projects .cover { box-shadow: 0 12px 26px -15px #244a6f66 }
+#about { --rule: #d5c2ac }
+#about::before {
+  background:
+    linear-gradient(90deg, transparent 3%, #e97c6266 3% calc(3% + 1px), transparent calc(3% + 1px)),
+    linear-gradient(90deg, transparent 31%, #fff5e68a 48%, #fce9d880),
+    linear-gradient(#ae74501c 1px, transparent 1px) center 12px / 100% 35px,
+    linear-gradient(115deg, #ffe1c8, #fff5e6 60%, #fce9d8);
+}
+#skills { --rule: #aecac2 }
+#skills::before {
+  background: linear-gradient(90deg, transparent 31%, #edf7ee85 48%, #daeee464),
+              var(--grid), linear-gradient(115deg, #cee9df, #edf7ee 64%, #daeee4);
+}
+#about::after, #skills::after {
+  left: -3%;
+  top: calc(var(--rhythm) + 7vw);
+  width: 39%;
+  height: min(24vw, 330px);
+  background: url('/flight.svg') center / contain no-repeat;
+}
+#skills::after { background-image: url('/layers.svg'); top: calc(var(--rhythm) + 10vw) }
+@media (width <= 800px) {
+  #about::after, #skills::after {
+    inset: 12px 0 auto auto;
+    width: 38%;
+    height: calc(var(--rhythm) + 28px);
+    background-position: right center;
+  }
+  #projects::before { background-size: 92vw auto, 19px 19px, auto; background-repeat: no-repeat, repeat, no-repeat }
+}
 h2 { font-size: clamp(3rem, 4.75vw, 4.875rem); line-height: 1.12; font-weight: 605 }
 h2 em { font-size: 1.06em }
 .section-top, footer .wrap { justify-content: space-between }
@@ -178,6 +264,7 @@ h2 em { font-size: 1.06em }
 .link, .project-links a, .profile-links a { gap: 7px }
 .link .icon, .project-links .icon, .profile-links .icon { width: 17px; stroke-width: 2 }
 .work { display: grid; gap: var(--rhythm) }
+#dpdp-shield { scroll-margin-top: 24px }
 .project { display: grid; grid-template-columns: 1.1fr 1fr; align-items: start; gap: min(6vw, 92px) }
 .cover { border-radius: 15px; overflow: hidden; background: #e9e7dc }
 .cover img { width: 100%; height: auto }
